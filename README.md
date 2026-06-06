@@ -1,6 +1,6 @@
 ### Hi there, I am Dawei Zhong 👋 
 
-I'm a Physics PhD candidate at 📚 University of Southern California 📚 working on ⚛️ Quantum Computing ⚛️. I also obtained M.S. in Computer Science and M.S. in Quantum Information Science at USC.
+I'm a Physics PhD candidate at 📚 University of Southern California 📚 working on ⚛️ Quantum Computing ⚛️. I also earned an M.S. in Computer Science and an M.S. in Quantum Information Science from USC.
 
 My research interests focus on quantum error correction, quantum error mitigation and their application to early fault-tolerant quantum devices. I am also interested in solving classical problems with quantum algorithms.
 
